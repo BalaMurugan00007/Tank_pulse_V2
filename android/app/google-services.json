@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "492871601442",
+    "firebase_url": "https://tank-pulse-15022026-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "tank-pulse-15022026",
+    "storage_bucket": "tank-pulse-15022026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492871601442:android:cba13d4fcb0f7fe977297b",
+        "android_client_info": {
+          "package_name": "com.connection"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDemzSuw7vepH4ElwhLrYGxVHRqnnrT9nA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
